@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RAG AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>📄 RAG AI Assistant</header>
+
+    <div class="upload">
+      <input type="file" id="file" multiple>
+
+      <button onclick="upload()">Upload</button>
+    </div>
+
+    <div id="chat" class="chat"></div>
+
+    <div class="input-area">
+      <textarea id="question" placeholder="Ask a question..." rows="2"></textarea>
+      <button onclick="ask()">➤</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
