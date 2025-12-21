@@ -3,20 +3,6 @@
 
 A **Retrieval-Augmented Generation (RAG)** based web application that allows users to **upload multiple PDF/DOCX files** and ask questions grounded strictly in the uploaded documents.
 
-The application is **deployed on Render** and is suitable for demos, internships, and academic submissions.
-
----
-
-## 🌐 Live Demo
-
-👉 **UI:**  
-https://your-render-url.onrender.com/ui
-
-👉 **API Example:**  
-https://your-render-url.onrender.com/ask?q=What+is+this+document+about
-
-> Replace `your-render-url` with your actual Render service URL.
-
 ---
 
 ## 🚀 Features
@@ -130,7 +116,8 @@ pip install -r requirements.txt
 
 Create `.env`:
 ```
-OPENROUTER_API_KEY=your_openrouter_api_key
+OPENAPI_API_KEY=your_openrouter_api_key
+OPENAI_API_BASE=https://openrouter.ai/api/v1
 ```
 
 ### 5️⃣ Run Locally
@@ -159,19 +146,6 @@ This application is deployed using **Render Web Services**.
   ```bash
   uvicorn app.main:app --host 0.0.0.0 --port 10000
   ```
-
-### Environment Variables (Render Dashboard)
-```
-OPENROUTER_API_KEY
-```
-
----
-
-## ⚠️ Notes on Render Free Tier
-
-- Uploaded files are **temporary**
-- App may **sleep when inactive**
-- Suitable for demos and evaluation, not production SaaS
 
 ---
 
